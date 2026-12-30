@@ -1,0 +1,7 @@
+[
+  {"name":"listener signature","text":"lab-user nc -lvp","expected_literal_match":true},
+  {"name":"normal process","text":"lab-user /usr/sbin/sshd","expected_literal_match":false},
+  {"name":"similar but distinct text","text":"lab-user nc --help","expected_literal_match":false},
+  {"name":"benign documentation text","text":"training note: nc -lvp","expected_literal_match":true},
+  {"name":"different argument spelling (known gap)","text":"lab-user nc -lv","expected_literal_match":false}
+]

@@ -1,0 +1,6 @@
+<group name="process_monitoring,">
+  <rule id="100500" level="12">
+    <match>nc -lvp</match>
+    <description>Netcat listener detected - possible backdoor</description>
+  </rule>
+</group>
